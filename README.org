@@ -118,16 +118,16 @@ status
 
 #+RESULTS: freebsd-dotfiles-xps
 #+begin_quote
-| 7a64bcb | Whisper commands and insertion.    | 20:34:55/28-11-2026 | HEAD -> master, github/master, github/HEAD |
-| c39cadb | silero                             | 23:48:21/27-11-2026 |                                            |
-| 410c8d6 | org tree Slide Mode                | 19:06:43/26-11-2026 |                                            |
-| 16939ba | emacs bookmarks                    | 23:08:00/25-11-2026 |                                            |
-| 21fb02c | emacs voice commands fixed typos   | 23:04:39/25-11-2026 |                                            |
-| 87eea33 | emacs voice commands notes         | 22:19:01/25-11-2026 |                                            |
-| dfc5651 | emacs voice commands               | 21:59:17/25-11-2026 |                                            |
-| 55d9ddc | emacs voice control                | 20:46:46/25-11-2026 |                                            |
-| 5f88cc3 | emacs voice window commands        | 20:36:53/25-11-2026 |                                            |
-| f852692 | emacs voice commands fixed comment | 20:34:14/25-11-2026 |                                            |
+| d3e9032 | whisper phony and dictation      | 21:05:44/28-11-2026 | HEAD -> master, github/master, github/HEAD |
+| 7a64bcb | Whisper commands and insertion.  | 20:34:55/28-11-2026 |                                            |
+| c39cadb | silero                           | 23:48:21/27-11-2026 |                                            |
+| 410c8d6 | org tree Slide Mode              | 19:06:43/26-11-2026 |                                            |
+| 16939ba | emacs bookmarks                  | 23:08:00/25-11-2026 |                                            |
+| 21fb02c | emacs voice commands fixed typos | 23:04:39/25-11-2026 |                                            |
+| 87eea33 | emacs voice commands notes       | 22:19:01/25-11-2026 |                                            |
+| dfc5651 | emacs voice commands             | 21:59:17/25-11-2026 |                                            |
+| 55d9ddc | emacs voice control              | 20:46:46/25-11-2026 |                                            |
+| 5f88cc3 | emacs voice window commands      | 20:36:53/25-11-2026 |                                            |
 #+end_quote
 
 *** freebsd-root-xps
