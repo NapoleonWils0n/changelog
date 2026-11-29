@@ -49,7 +49,8 @@ git status
 
 #+RESULTS: cerberus
 #+begin_quote
-| 61f44955 | dictation and commands                 | 14:36:12/29-11-2026 | HEAD -> master, github/master, github/HEAD |
+| c8a59a5c | scratch buffer command.                | 15:29:08/29-11-2026 | HEAD -> master, github/master, github/HEAD |
+| 61f44955 | dictation and commands                 | 14:36:12/29-11-2026 |                                            |
 | b2d32053 | buffer commands                        | 14:18:34/29-11-2026 |                                            |
 | 8a485cbd | fd convert mkv to mp4 with stream copy | 15:24:47/27-11-2026 |                                            |
 | 2021bb4e | org tree slide mode                    | 19:13:01/26-11-2026 |                                            |
@@ -58,7 +59,6 @@ git status
 | f5574dc3 | silero-vad                             | 00:54:24/17-11-2026 |                                            |
 | 3d1ec07a | telegram                               | 22:47:05/11-11-2026 |                                            |
 | 12f6c27a | whisper commands                       | 23:29:36/07-11-2026 |                                            |
-| dba9f931 | whisper                                | 11:18:02/07-11-2026 |                                            |
 #+end_quote
 
 ** freebsd
@@ -118,7 +118,9 @@ status
 
 #+RESULTS: freebsd-dotfiles-xps
 #+begin_quote
-| 551962e | buffer commands                         | 14:17:35/29-11-2026          | HEAD -> master, github/master, github/HEAD |   |
+| 9a80481 | Scratch buffer voice commands.          | 15:30:12/29-11-2026          | HEAD -> master, github/master, github/HEAD |   |
+| 09e7fdc | whisper command and dictation modes     | 14:34:20/29-11-2026          |                                            |   |
+| 551962e | buffer commands                         | 14:17:35/29-11-2026          |                                            |   |
 | 9ce5587 | emacs init.el whisper keyboard shortcut | 23:23:09/28-11-2026          |                                            |   |
 | bf3a9b5 | whisper url                             | 23:08:57/28-11-2026          |                                            |   |
 | 78053b9 | Whisper                                 | Command and Dictation modes. | 21:48:41/28-11-2026                        |   |
@@ -126,8 +128,6 @@ status
 | d3e9032 | whisper phony and dictation             | 21:05:44/28-11-2026          |                                            |   |
 | 7a64bcb | Whisper commands and insertion.         | 20:34:55/28-11-2026          |                                            |   |
 | c39cadb | silero                                  | 23:48:21/27-11-2026          |                                            |   |
-| 410c8d6 | org tree Slide Mode                     | 19:06:43/26-11-2026          |                                            |   |
-| 16939ba | emacs bookmarks                         | 23:08:00/25-11-2026          |                                            |   |
 #+end_quote
 
 *** freebsd-root-xps
