@@ -49,7 +49,8 @@ git status
 
 #+RESULTS: cerberus
 #+begin_quote
-| c8a59a5c | scratch buffer command.                | 15:29:08/29-11-2026 | HEAD -> master, github/master, github/HEAD |
+| 2700aa09 | emacs mangobar                         | 22:16:08/29-11-2026 | HEAD -> master, github/master, github/HEAD |
+| c8a59a5c | scratch buffer command.                | 15:29:08/29-11-2026 |                                            |
 | 61f44955 | dictation and commands                 | 14:36:12/29-11-2026 |                                            |
 | b2d32053 | buffer commands                        | 14:18:34/29-11-2026 |                                            |
 | 8a485cbd | fd convert mkv to mp4 with stream copy | 15:24:47/27-11-2026 |                                            |
@@ -58,7 +59,6 @@ git status
 | b0773dd9 | silero                                 | 21:56:04/18-11-2026 |                                            |
 | f5574dc3 | silero-vad                             | 00:54:24/17-11-2026 |                                            |
 | 3d1ec07a | telegram                               | 22:47:05/11-11-2026 |                                            |
-| 12f6c27a | whisper commands                       | 23:29:36/07-11-2026 |                                            |
 #+end_quote
 
 ** freebsd
@@ -118,7 +118,8 @@ status
 
 #+RESULTS: freebsd-dotfiles-xps
 #+begin_quote
-| 9a80481 | Scratch buffer voice commands.          | 15:30:12/29-11-2026          | HEAD -> master, github/master, github/HEAD |   |
+| 7b577bb | emacs mangobar display commands         | 22:12:40/29-11-2026          | HEAD -> master, github/master, github/HEAD |   |
+| 9a80481 | Scratch buffer voice commands.          | 15:30:12/29-11-2026          |                                            |   |
 | 09e7fdc | whisper command and dictation modes     | 14:34:20/29-11-2026          |                                            |   |
 | 551962e | buffer commands                         | 14:17:35/29-11-2026          |                                            |   |
 | 9ce5587 | emacs init.el whisper keyboard shortcut | 23:23:09/28-11-2026          |                                            |   |
@@ -127,7 +128,6 @@ status
 | 9549e3e | whisper command and dictation modes     | 21:15:49/28-11-2026          |                                            |   |
 | d3e9032 | whisper phony and dictation             | 21:05:44/28-11-2026          |                                            |   |
 | 7a64bcb | Whisper commands and insertion.         | 20:34:55/28-11-2026          |                                            |   |
-| c39cadb | silero                                  | 23:48:21/27-11-2026          |                                            |   |
 #+end_quote
 
 *** freebsd-root-xps
