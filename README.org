@@ -27,7 +27,7 @@ expanded_path=$(eval echo "${path}") # Force shell expansion
 git -C "${expanded_path}" log --pretty=format:'%h, %s, %cd, "%D"' -10 --date=format:'%H:%M:%S/%d-%m-%Y' 
 #+end_src
 
-** PRO cerberus
+** cerberus
 
 github url
 
@@ -96,7 +96,7 @@ status
 | 2a8bde1 | ossuary rust                      | 20:22:33/28-10-2026 |                               |
 #+end_quote
 
-*** PRO freebsd-dotfiles-xps
+*** freebsd-dotfiles-xps
 
 github url
 
