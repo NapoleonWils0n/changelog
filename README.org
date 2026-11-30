@@ -49,7 +49,8 @@ git status
 
 #+RESULTS: cerberus
 #+begin_quote
-| 2700aa09 | emacs mangobar                         | 22:16:08/29-11-2026 | HEAD -> master, github/master, github/HEAD |
+| c462a2d3 | updated document.                      | 22:15:39/30-11-2026 | HEAD -> master, github/master, github/HEAD |
+| 2700aa09 | emacs mangobar                         | 22:16:08/29-11-2026 |                                            |
 | c8a59a5c | scratch buffer command.                | 15:29:08/29-11-2026 |                                            |
 | 61f44955 | dictation and commands                 | 14:36:12/29-11-2026 |                                            |
 | b2d32053 | buffer commands                        | 14:18:34/29-11-2026 |                                            |
@@ -58,7 +59,6 @@ git status
 | 8a1a4408 | voice commands phony                   | 23:05:39/25-11-2026 |                                            |
 | b0773dd9 | silero                                 | 21:56:04/18-11-2026 |                                            |
 | f5574dc3 | silero-vad                             | 00:54:24/17-11-2026 |                                            |
-| 3d1ec07a | telegram                               | 22:47:05/11-11-2026 |                                            |
 #+end_quote
 
 ** freebsd
