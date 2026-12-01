@@ -49,7 +49,8 @@ git status
 
 #+RESULTS: cerberus
 #+begin_quote
-| c462a2d3 | updated document.                      | 22:15:39/30-11-2026 | HEAD -> master, github/master, github/HEAD |
+| a2a07f3a | emacs phony upstream                   | 21:26:25/01-12-2026 | HEAD -> master, github/master, github/HEAD |
+| c462a2d3 | updated document.                      | 22:15:39/30-11-2026 |                                            |
 | 2700aa09 | emacs mangobar                         | 22:16:08/29-11-2026 |                                            |
 | c8a59a5c | scratch buffer command.                | 15:29:08/29-11-2026 |                                            |
 | 61f44955 | dictation and commands                 | 14:36:12/29-11-2026 |                                            |
@@ -58,7 +59,6 @@ git status
 | 2021bb4e | org tree slide mode                    | 19:13:01/26-11-2026 |                                            |
 | 8a1a4408 | voice commands phony                   | 23:05:39/25-11-2026 |                                            |
 | b0773dd9 | silero                                 | 21:56:04/18-11-2026 |                                            |
-| f5574dc3 | silero-vad                             | 00:54:24/17-11-2026 |                                            |
 #+end_quote
 
 ** freebsd
@@ -96,7 +96,7 @@ status
 | 2a8bde1 | ossuary rust                      | 20:22:33/28-10-2026 |                               |
 #+end_quote
 
-*** freebsd-dotfiles-xps
+*** XPS freebsd-dotfiles-xps
 
 github url
 
@@ -118,7 +118,8 @@ status
 
 #+RESULTS: freebsd-dotfiles-xps
 #+begin_quote
-| 7b577bb | emacs mangobar display commands         | 22:12:40/29-11-2026          | HEAD -> master, github/master, github/HEAD |   |
+| a4804d9 | emacs phony upstream package            | 21:26:05/01-12-2026          | HEAD -> master, github/master, github/HEAD |   |
+| 7b577bb | emacs mangobar display commands         | 22:12:40/29-11-2026          |                                            |   |
 | 9a80481 | Scratch buffer voice commands.          | 15:30:12/29-11-2026          |                                            |   |
 | 09e7fdc | whisper command and dictation modes     | 14:34:20/29-11-2026          |                                            |   |
 | 551962e | buffer commands                         | 14:17:35/29-11-2026          |                                            |   |
@@ -127,7 +128,6 @@ status
 | 78053b9 | Whisper                                 | Command and Dictation modes. | 21:48:41/28-11-2026                        |   |
 | 9549e3e | whisper command and dictation modes     | 21:15:49/28-11-2026          |                                            |   |
 | d3e9032 | whisper phony and dictation             | 21:05:44/28-11-2026          |                                            |   |
-| 7a64bcb | Whisper commands and insertion.         | 20:34:55/28-11-2026          |                                            |   |
 #+end_quote
 
 *** freebsd-root-xps
