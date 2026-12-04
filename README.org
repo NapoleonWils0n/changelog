@@ -118,16 +118,16 @@ status
 
 #+RESULTS: freebsd-dotfiles-xps
 #+begin_quote
-| 1732a38 | Pony Fix Workspace 3.                   | 15:47:08/02-12-2026          | HEAD -> master, github/master, github/HEAD |   |
-| a4804d9 | emacs phony upstream package            | 21:26:05/01-12-2026          |                                            |   |
-| 7b577bb | emacs mangobar display commands         | 22:12:40/29-11-2026          |                                            |   |
-| 9a80481 | Scratch buffer voice commands.          | 15:30:12/29-11-2026          |                                            |   |
-| 09e7fdc | whisper command and dictation modes     | 14:34:20/29-11-2026          |                                            |   |
-| 551962e | buffer commands                         | 14:17:35/29-11-2026          |                                            |   |
-| 9ce5587 | emacs init.el whisper keyboard shortcut | 23:23:09/28-11-2026          |                                            |   |
-| bf3a9b5 | whisper url                             | 23:08:57/28-11-2026          |                                            |   |
-| 78053b9 | Whisper                                 | Command and Dictation modes. | 21:48:41/28-11-2026                        |   |
-| 9549e3e | whisper command and dictation modes     | 21:15:49/28-11-2026          |                                            |   |
+| 6239999 | Whisper.                                | 13:30:52/04-12-2026          | HEAD -> master, github/master, github/HEAD |
+| 1732a38 | Pony Fix Workspace 3.                   | 15:47:08/02-12-2026          |                                            |
+| a4804d9 | emacs phony upstream package            | 21:26:05/01-12-2026          |                                            |
+| 7b577bb | emacs mangobar display commands         | 22:12:40/29-11-2026          |                                            |
+| 9a80481 | Scratch buffer voice commands.          | 15:30:12/29-11-2026          |                                            |
+| 09e7fdc | whisper command and dictation modes     | 14:34:20/29-11-2026          |                                            |
+| 551962e | buffer commands                         | 14:17:35/29-11-2026          |                                            |
+| 9ce5587 | emacs init.el whisper keyboard shortcut | 23:23:09/28-11-2026          |                                            |
+| bf3a9b5 | whisper url                             | 23:08:57/28-11-2026          |                                            |
+| 78053b9 | Whisper                                 | Command and Dictation modes. | 21:48:41/28-11-2026                        |
 #+end_quote
 
 *** freebsd-root-xps
@@ -370,3 +370,5 @@ status
 ** todo
 
 pull from github
+
+freebsd-cuda
