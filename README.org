@@ -62,7 +62,7 @@ git status
 #+end_quote
 
 ** freebsd
-*** freebsd-bin-xps
+*** XPS freebsd-bin-xps
 
 github url
 
@@ -84,7 +84,8 @@ status
 
 #+RESULTS: freebsd-bin-xps
 #+begin_quote
-| 54f3dd1 | yt-dlp                            | 23:47:52/24-11-2026 | HEAD -> master, github/master |
+| c946c40 | yt-dlp                            | 13:32:32/06-12-2026 | HEAD -> master, github/master |
+| 54f3dd1 | yt-dlp                            | 23:47:52/24-11-2026 |                               |
 | 64239cd | gitignore whisper server          | 22:37:08/02-11-2026 |                               |
 | f2288fd | record desktop audio shell script | 00:57:26/31-10-2026 |                               |
 | 6f29e69 | record-desktop-audio              | 00:49:23/31-10-2026 |                               |
@@ -93,7 +94,6 @@ status
 | 92c9128 | dnxhd removed                     | 21:35:19/30-10-2026 |                               |
 | ea597da | loopback-oss rust                 | 20:47:57/30-10-2026 |                               |
 | 7df812d | loopback-oss shell script removed | 20:47:38/30-10-2026 |                               |
-| 2a8bde1 | ossuary rust                      | 20:22:33/28-10-2026 |                               |
 #+end_quote
 
 *** XPS freebsd-dotfiles-xps
@@ -266,7 +266,7 @@ status
 #+end_quote
 
 ** debian
-*** debian-bin
+*** XPS debian-bin
 
 github url
 
@@ -288,7 +288,8 @@ status
 
 #+RESULTS: debian-bin
 #+begin_quote
-| e7405ee | yt-dlp                                                        | 23:48:31/24-11-2026 | HEAD -> master, github/master, github/HEAD |
+| 53de464 | yt-dlp                                                        | 13:33:01/06-12-2026 | HEAD -> master, github/master, github/HEAD |
+| e7405ee | yt-dlp                                                        | 23:48:31/24-11-2026 |                                            |
 | e968de3 | removed old scripts                                           | 21:44:26/30-10-2026 |                                            |
 | c0be8c1 | ossuary linux luks uuid                                       | 14:58:11/29-10-2026 |                                            |
 | 16002c0 | ossuary rust                                                  | 20:30:29/28-10-2026 |                                            |
@@ -297,7 +298,6 @@ status
 | 5195034 | ossuary shell script removed                                  | 20:27:25/28-10-2026 |                                            |
 | 7a4b93b | yt-dlp                                                        | 23:09:17/26-10-2026 |                                            |
 | 0.0     | syncthing                                                     | 22:18:11/23-10-2026 |                                            |
-| ff126e9 | yt-dlp                                                        | 01:24:46/22-10-2026 |                                            |
 #+end_quote
 
 *** debian-dotfiles
