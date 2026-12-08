@@ -118,16 +118,16 @@ status
 
 #+RESULTS: freebsd-dotfiles-xps
 #+begin_quote
-| 596d260 | mangowm wlr which key                   | 22:53:21/07-12-2026 | HEAD -> master, github/master, github/HEAD |
-| 498c23f | silero vad emacs                        | 22:19:34/07-12-2026 |                                            |
-| 6239999 | Whisper.                                | 13:30:52/04-12-2026 |                                            |
-| 1732a38 | Pony Fix Workspace 3.                   | 15:47:08/02-12-2026 |                                            |
-| a4804d9 | emacs phony upstream package            | 21:26:05/01-12-2026 |                                            |
-| 7b577bb | emacs mangobar display commands         | 22:12:40/29-11-2026 |                                            |
-| 9a80481 | Scratch buffer voice commands.          | 15:30:12/29-11-2026 |                                            |
-| 09e7fdc | whisper command and dictation modes     | 14:34:20/29-11-2026 |                                            |
-| 551962e | buffer commands                         | 14:17:35/29-11-2026 |                                            |
-| 9ce5587 | emacs init.el whisper keyboard shortcut | 23:23:09/28-11-2026 |                                            |
+| f941a15 | mangowm fixed typo                  | 13:08:34/08-12-2026 | HEAD -> master, github/master, github/HEAD |
+| 596d260 | mangowm wlr which key               | 22:53:21/07-12-2026 |                                            |
+| 498c23f | silero vad emacs                    | 22:19:34/07-12-2026 |                                            |
+| 6239999 | Whisper.                            | 13:30:52/04-12-2026 |                                            |
+| 1732a38 | Pony Fix Workspace 3.               | 15:47:08/02-12-2026 |                                            |
+| a4804d9 | emacs phony upstream package        | 21:26:05/01-12-2026 |                                            |
+| 7b577bb | emacs mangobar display commands     | 22:12:40/29-11-2026 |                                            |
+| 9a80481 | Scratch buffer voice commands.      | 15:30:12/29-11-2026 |                                            |
+| 09e7fdc | whisper command and dictation modes | 14:34:20/29-11-2026 |                                            |
+| 551962e | buffer commands                     | 14:17:35/29-11-2026 |                                            |
 #+end_quote
 
 *** freebsd-root-xps
