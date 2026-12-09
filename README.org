@@ -27,7 +27,7 @@ expanded_path=$(eval echo "${path}") # Force shell expansion
 git -C "${expanded_path}" log --pretty=format:'%h, %s, %cd, "%D"' -10 --date=format:'%H:%M:%S/%d-%m-%Y' 
 #+end_src
 
-** cerberus
+** XPS cerberus
 
 github url
 
@@ -49,16 +49,16 @@ git status
 
 #+RESULTS: cerberus
 #+begin_quote
-| 4bb44a70 | whisper dictation mode  | 15:31:24/08-12-2026 | HEAD -> master, github/master, github/HEAD |
-| 17fe0479 | silero vad emacs        | 22:33:20/07-12-2026 |                                            |
-| 1d1122eb | silero vad              | 22:27:52/07-12-2026 |                                            |
-| 85224231 | at command              | 14:39:13/05-12-2026 |                                            |
-| 37899ad5 | at freebsd              | 15:14:14/02-12-2026 |                                            |
-| a2a07f3a | emacs phony upstream    | 21:26:25/01-12-2026 |                                            |
-| c462a2d3 | updated document.       | 22:15:39/30-11-2026 |                                            |
-| 2700aa09 | emacs mangobar          | 22:16:08/29-11-2026 |                                            |
-| c8a59a5c | scratch buffer command. | 15:29:08/29-11-2026 |                                            |
-| 61f44955 | dictation and commands  | 14:36:12/29-11-2026 |                                            |
+| 4e2c5697 | emacs command and dictaion modes speech commands | 20:47:23/09-12-2026 | HEAD -> master, github/master, github/HEAD |
+| 4bb44a70 | whisper dictation mode                           | 15:31:24/08-12-2026 |                                            |
+| 17fe0479 | silero vad emacs                                 | 22:33:20/07-12-2026 |                                            |
+| 1d1122eb | silero vad                                       | 22:27:52/07-12-2026 |                                            |
+| 85224231 | at command                                       | 14:39:13/05-12-2026 |                                            |
+| 37899ad5 | at freebsd                                       | 15:14:14/02-12-2026 |                                            |
+| a2a07f3a | emacs phony upstream                             | 21:26:25/01-12-2026 |                                            |
+| c462a2d3 | updated document.                                | 22:15:39/30-11-2026 |                                            |
+| 2700aa09 | emacs mangobar                                   | 22:16:08/29-11-2026 |                                            |
+| c8a59a5c | scratch buffer command.                          | 15:29:08/29-11-2026 |                                            |
 #+end_quote
 
 ** freebsd
