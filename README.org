@@ -49,7 +49,8 @@ git status
 
 #+RESULTS: cerberus
 #+begin_quote
-| b4baf850 | voice commands                                   | 17:20:39/11-12-2026 | HEAD -> master, github/master, github/HEAD |
+| 2d9af90b | yt-dlp download video and audio formats          | 19:50:59/11-12-2026 | HEAD -> master, github/master, github/HEAD |
+| b4baf850 | voice commands                                   | 17:20:39/11-12-2026 |                                            |
 | 4e2c5697 | emacs command and dictaion modes speech commands | 20:47:23/09-12-2026 |                                            |
 | 4bb44a70 | whisper dictation mode                           | 15:31:24/08-12-2026 |                                            |
 | 17fe0479 | silero vad emacs                                 | 22:33:20/07-12-2026 |                                            |
@@ -58,7 +59,6 @@ git status
 | 37899ad5 | at freebsd                                       | 15:14:14/02-12-2026 |                                            |
 | a2a07f3a | emacs phony upstream                             | 21:26:25/01-12-2026 |                                            |
 | c462a2d3 | updated document.                                | 22:15:39/30-11-2026 |                                            |
-| 2700aa09 | emacs mangobar                                   | 22:16:08/29-11-2026 |                                            |
 #+end_quote
 
 ** freebsd
