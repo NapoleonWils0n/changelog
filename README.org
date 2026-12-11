@@ -49,7 +49,8 @@ git status
 
 #+RESULTS: cerberus
 #+begin_quote
-| 4e2c5697 | emacs command and dictaion modes speech commands | 20:47:23/09-12-2026 | HEAD -> master, github/master, github/HEAD |
+| b4baf850 | voice commands                                   | 17:20:39/11-12-2026 | HEAD -> master, github/master, github/HEAD |
+| 4e2c5697 | emacs command and dictaion modes speech commands | 20:47:23/09-12-2026 |                                            |
 | 4bb44a70 | whisper dictation mode                           | 15:31:24/08-12-2026 |                                            |
 | 17fe0479 | silero vad emacs                                 | 22:33:20/07-12-2026 |                                            |
 | 1d1122eb | silero vad                                       | 22:27:52/07-12-2026 |                                            |
@@ -58,7 +59,6 @@ git status
 | a2a07f3a | emacs phony upstream                             | 21:26:25/01-12-2026 |                                            |
 | c462a2d3 | updated document.                                | 22:15:39/30-11-2026 |                                            |
 | 2700aa09 | emacs mangobar                                   | 22:16:08/29-11-2026 |                                            |
-| c8a59a5c | scratch buffer command.                          | 15:29:08/29-11-2026 |                                            |
 #+end_quote
 
 ** freebsd
@@ -118,7 +118,8 @@ status
 
 #+RESULTS: freebsd-dotfiles-xps
 #+begin_quote
-| fd4f545 | command and dictation modes speech commands | 20:37:13/09-12-2026 | HEAD -> master, github/master, github/HEAD |
+| a100cbd | emacs silero shell commands                 | 17:16:50/11-12-2026 | HEAD -> master, github/master, github/HEAD |
+| fd4f545 | command and dictation modes speech commands | 20:37:13/09-12-2026 |                                            |
 | 3894f64 | whisper dictation mode trim white space     | 15:29:53/08-12-2026 |                                            |
 | f941a15 | mangowm fixed typo                          | 13:08:34/08-12-2026 |                                            |
 | 596d260 | mangowm wlr which key                       | 22:53:21/07-12-2026 |                                            |
@@ -127,7 +128,6 @@ status
 | 1732a38 | Pony Fix Workspace 3.                       | 15:47:08/02-12-2026 |                                            |
 | a4804d9 | emacs phony upstream package                | 21:26:05/01-12-2026 |                                            |
 | 7b577bb | emacs mangobar display commands             | 22:12:40/29-11-2026 |                                            |
-| 9a80481 | Scratch buffer voice commands.              | 15:30:12/29-11-2026 |                                            |
 #+end_quote
 
 *** freebsd-root-xps
