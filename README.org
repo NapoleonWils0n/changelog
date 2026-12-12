@@ -118,7 +118,8 @@ status
 
 #+RESULTS: freebsd-dotfiles-xps
 #+begin_quote
-| a100cbd | emacs silero shell commands                 | 17:16:50/11-12-2026 | HEAD -> master, github/master, github/HEAD |
+| c5ed3df | emamux                                      | 14:07:08/12-12-2026 | HEAD -> master, github/master, github/HEAD |
+| a100cbd | emacs silero shell commands                 | 17:16:50/11-12-2026 |                                            |
 | fd4f545 | command and dictation modes speech commands | 20:37:13/09-12-2026 |                                            |
 | 3894f64 | whisper dictation mode trim white space     | 15:29:53/08-12-2026 |                                            |
 | f941a15 | mangowm fixed typo                          | 13:08:34/08-12-2026 |                                            |
@@ -127,7 +128,6 @@ status
 | 6239999 | Whisper.                                    | 13:30:52/04-12-2026 |                                            |
 | 1732a38 | Pony Fix Workspace 3.                       | 15:47:08/02-12-2026 |                                            |
 | a4804d9 | emacs phony upstream package                | 21:26:05/01-12-2026 |                                            |
-| 7b577bb | emacs mangobar display commands             | 22:12:40/29-11-2026 |                                            |
 #+end_quote
 
 *** freebsd-root-xps
