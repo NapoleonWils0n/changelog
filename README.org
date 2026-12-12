@@ -27,7 +27,7 @@ expanded_path=$(eval echo "${path}") # Force shell expansion
 git -C "${expanded_path}" log --pretty=format:'%h, %s, %cd, "%D"' -10 --date=format:'%H:%M:%S/%d-%m-%Y' 
 #+end_src
 
-** cerberus
+** XPS cerberus
 
 github url
 
@@ -48,21 +48,9 @@ git status
 #+end_src
 
 #+RESULTS: cerberus
-#+begin_quote
-| 2d9af90b | yt-dlp download video and audio formats          | 19:50:59/11-12-2026 | HEAD -> master, github/master, github/HEAD |
-| b4baf850 | voice commands                                   | 17:20:39/11-12-2026 |                                            |
-| 4e2c5697 | emacs command and dictaion modes speech commands | 20:47:23/09-12-2026 |                                            |
-| 4bb44a70 | whisper dictation mode                           | 15:31:24/08-12-2026 |                                            |
-| 17fe0479 | silero vad emacs                                 | 22:33:20/07-12-2026 |                                            |
-| 1d1122eb | silero vad                                       | 22:27:52/07-12-2026 |                                            |
-| 85224231 | at command                                       | 14:39:13/05-12-2026 |                                            |
-| 37899ad5 | at freebsd                                       | 15:14:14/02-12-2026 |                                            |
-| a2a07f3a | emacs phony upstream                             | 21:26:25/01-12-2026 |                                            |
-| c462a2d3 | updated document.                                | 22:15:39/30-11-2026 |                                            |
-#+end_quote
 
 ** freebsd
-*** freebsd-bin-xps
+*** XPS freebsd-bin-xps
 
 github url
 
@@ -84,7 +72,9 @@ status
 
 #+RESULTS: freebsd-bin-xps
 #+begin_quote
-| c946c40 | yt-dlp                            | 13:32:32/06-12-2026 | HEAD -> master, github/master |
+| 092f64d | nv-sglrun                         | 19:00:20/12-12-2026 | HEAD -> master, github/master |
+| f8cbeae | nv-sglrun new build               | 18:58:33/12-12-2026 |                               |
+| c946c40 | yt-dlp                            | 13:32:32/06-12-2026 |                               |
 | 54f3dd1 | yt-dlp                            | 23:47:52/24-11-2026 |                               |
 | 64239cd | gitignore whisper server          | 22:37:08/02-11-2026 |                               |
 | f2288fd | record desktop audio shell script | 00:57:26/31-10-2026 |                               |
@@ -92,8 +82,6 @@ status
 | 76a6083 | adding new version                | 23:16:20/30-10-2026 |                               |
 | 8b0f969 | removed unused scripts            | 21:41:22/30-10-2026 |                               |
 | 92c9128 | dnxhd removed                     | 21:35:19/30-10-2026 |                               |
-| ea597da | loopback-oss rust                 | 20:47:57/30-10-2026 |                               |
-| 7df812d | loopback-oss shell script removed | 20:47:38/30-10-2026 |                               |
 #+end_quote
 
 *** freebsd-dotfiles-xps
