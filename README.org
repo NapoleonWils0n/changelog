@@ -197,7 +197,7 @@ status
 | 6461e2f | openbsd bin macbook | 22:21:12/16-09-2026 |                                            |
 #+end_quote
 
-*** openbsd-dotfiles-macbook
+*** XPS openbsd-dotfiles-macbook
 
 github url
 
@@ -219,7 +219,8 @@ status
 
 #+RESULTS: openbsd-dotfiles-macbook
 #+begin_quote
-| e0ad8a9 | remove gptel     | 23:01:07/19-10-2026 | HEAD -> master, github/master |
+| faed922 | emamux           | 14:14:57/12-12-2026 | HEAD -> master, github/master |
+| e0ad8a9 | remove gptel     | 23:01:07/19-10-2026 |                               |
 | 9512bb6 | emacs gptel      | 00:09:12/19-10-2026 |                               |
 | 047ad8d | wf-recorder      | 15:03:33/26-09-2026 |                               |
 | 221597  | mpv config       | 18:43:58/22-09-2026 |                               |
@@ -228,7 +229,6 @@ status
 | f0c0ff7 | zshenv ffplay    | 15:07:20/17-09-2026 |                               |
 | ee5fe30 | pkg list         | 14:49:41/17-09-2026 |                               |
 | 3d9956e | dwl              | 14:07:07/17-09-2026 |                               |
-| f792795 | grim             | 13:59:24/17-09-2026 |                               |
 #+end_quote
 
 *** openbsd-root-macbook
@@ -300,7 +300,7 @@ status
 | 0.0     | syncthing                                                     | 22:18:11/23-10-2026 |                                            |
 #+end_quote
 
-*** debian-dotfiles
+*** XPS debian-dotfiles
 
 github url
 
@@ -322,7 +322,8 @@ status
 
 #+RESULTS: debian-dotfiles
 #+begin_quote
-| b070bfc | rust mode                  | 22:07:24/30-10-2026 | HEAD -> master, github/master, github/HEAD |
+| 5b99c2a | emamux                     | 14:13:33/12-12-2026 | HEAD -> master, github/master, github/HEAD |
+| b070bfc | rust mode                  | 22:07:24/30-10-2026 |                                            |
 | 0d693fc | removed gptel tool and mcp | 20:58:15/20-10-2026 |                                            |
 | 830989d | emacs gptel gemini mcp     | 13:49:15/20-10-2026 |                                            |
 | 9a70449 | remove gptel               | 23:00:32/19-10-2026 |                                            |
@@ -331,7 +332,6 @@ status
 | f20a152 | emacs tramp ssh            | 22:35:12/10-09-2026 |                                            |
 | 02640a4 | debian-dotfiles            | 13:48:29/05-09-2026 |                                            |
 | a1d72d8 | emamux                     | 13:43:36/05-09-2026 |                                            |
-| 22198fa | emacs-emamux               | 00:17:52/04-09-2026 |                                            |
 #+end_quote
 
 *** debian-root
