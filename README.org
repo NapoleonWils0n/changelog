@@ -106,16 +106,16 @@ status
 
 #+RESULTS: freebsd-dotfiles-xps
 #+begin_quote
-| 464f220 | emacs dired sort by size                    | 15:36:28/13-12-2026 | HEAD -> master, github/master, github/HEAD |
-| 37d9aee | emacs dired sort by size                    | 15:33:55/13-12-2026 |                                            |
-| c5ed3df | emamux                                      | 14:07:08/12-12-2026 |                                            |
-| a100cbd | emacs silero shell commands                 | 17:16:50/11-12-2026 |                                            |
-| fd4f545 | command and dictation modes speech commands | 20:37:13/09-12-2026 |                                            |
-| 3894f64 | whisper dictation mode trim white space     | 15:29:53/08-12-2026 |                                            |
-| f941a15 | mangowm fixed typo                          | 13:08:34/08-12-2026 |                                            |
-| 596d260 | mangowm wlr which key                       | 22:53:21/07-12-2026 |                                            |
-| 498c23f | silero vad emacs                            | 22:19:34/07-12-2026 |                                            |
-| 6239999 | Whisper.                                    | 13:30:52/04-12-2026 |                                            |
+| 1.851e+83 | dired listing switches                      | 18:10:08/13-12-2026 | HEAD -> master, github/master, github/HEAD |
+| 464f220   | emacs dired sort by size                    | 15:36:28/13-12-2026 |                                            |
+| 37d9aee   | emacs dired sort by size                    | 15:33:55/13-12-2026 |                                            |
+| c5ed3df   | emamux                                      | 14:07:08/12-12-2026 |                                            |
+| a100cbd   | emacs silero shell commands                 | 17:16:50/11-12-2026 |                                            |
+| fd4f545   | command and dictation modes speech commands | 20:37:13/09-12-2026 |                                            |
+| 3894f64   | whisper dictation mode trim white space     | 15:29:53/08-12-2026 |                                            |
+| f941a15   | mangowm fixed typo                          | 13:08:34/08-12-2026 |                                            |
+| 596d260   | mangowm wlr which key                       | 22:53:21/07-12-2026 |                                            |
+| 498c23f   | silero vad emacs                            | 22:19:34/07-12-2026 |                                            |
 #+end_quote
 
 *** freebsd-root-xps
@@ -207,7 +207,8 @@ status
 
 #+RESULTS: openbsd-dotfiles-macbook
 #+begin_quote
-| 518f422 | emacs dired sort by size | 15:37:30/13-12-2026 | HEAD -> master, github/master |
+| d8cfaad | dired listing switches   | 18:18:29/13-12-2026 | HEAD -> master, github/master |
+| 518f422 | emacs dired sort by size | 15:37:30/13-12-2026 |                               |
 | faed922 | emamux                   | 14:14:57/12-12-2026 |                               |
 | e0ad8a9 | remove gptel             | 23:01:07/19-10-2026 |                               |
 | 9512bb6 | emacs gptel              | 00:09:12/19-10-2026 |                               |
@@ -216,7 +217,6 @@ status
 | 8d426e1 | xdg Downloads            | 15:37:48/22-09-2026 |                               |
 | cd8ef1d | openbsd dotfiles         | 13:19:21/18-09-2026 |                               |
 | f0c0ff7 | zshenv ffplay            | 15:07:20/17-09-2026 |                               |
-| ee5fe30 | pkg list                 | 14:49:41/17-09-2026 |                               |
 #+end_quote
 
 *** openbsd-root-macbook
@@ -310,7 +310,8 @@ status
 
 #+RESULTS: debian-dotfiles
 #+begin_quote
-| 9224900000.0 | emacs dired sort by size   | 15:38:30/13-12-2026 | HEAD -> master, github/master, github/HEAD |
+| 283ee7c      | dired listing switches     | 18:19:54/13-12-2026 | HEAD -> master, github/master, github/HEAD |
+| 9224900000.0 | emacs dired sort by size   | 15:38:30/13-12-2026 |                                            |
 | 5b99c2a      | emamux                     | 14:13:33/12-12-2026 |                                            |
 | b070bfc      | rust mode                  | 22:07:24/30-10-2026 |                                            |
 | 0d693fc      | removed gptel tool and mcp | 20:58:15/20-10-2026 |                                            |
@@ -319,7 +320,6 @@ status
 | 9c1bb5d      | emacs gptel                | 00:07:59/19-10-2026 |                                            |
 | 4e376c3      | removed gptel              | 18:22:22/08-10-2026 |                                            |
 | f20a152      | emacs tramp ssh            | 22:35:12/10-09-2026 |                                            |
-| 02640a4      | debian-dotfiles            | 13:48:29/05-09-2026 |                                            |
 #+end_quote
 
 *** debian-root
