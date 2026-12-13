@@ -72,7 +72,8 @@ status
 
 #+RESULTS: freebsd-bin-xps
 #+begin_quote
-| 092f64d | nv-sglrun                         | 19:00:20/12-12-2026 | HEAD -> master, github/master |
+| fd5f1be | yt-dlp                            | 13:58:39/13-12-2026 | HEAD -> master, github/master |
+| 092f64d | nv-sglrun                         | 19:00:20/12-12-2026 |                               |
 | f8cbeae | nv-sglrun new build               | 18:58:33/12-12-2026 |                               |
 | c946c40 | yt-dlp                            | 13:32:32/06-12-2026 |                               |
 | 54f3dd1 | yt-dlp                            | 23:47:52/24-11-2026 |                               |
@@ -81,7 +82,6 @@ status
 | 6f29e69 | record-desktop-audio              | 00:49:23/31-10-2026 |                               |
 | 76a6083 | adding new version                | 23:16:20/30-10-2026 |                               |
 | 8b0f969 | removed unused scripts            | 21:41:22/30-10-2026 |                               |
-| 92c9128 | dnxhd removed                     | 21:35:19/30-10-2026 |                               |
 #+end_quote
 
 *** freebsd-dotfiles-xps
@@ -254,7 +254,7 @@ status
 #+end_quote
 
 ** debian
-*** debian-bin
+*** XPS debian-bin
 
 github url
 
@@ -276,7 +276,8 @@ status
 
 #+RESULTS: debian-bin
 #+begin_quote
-| 4ef2b70 | syncthing                                                     | 14:30:45/12-12-2026 | HEAD -> master, github/master, github/HEAD |
+| 819c1f9 | yt-dlp                                                        | 13:59:39/13-12-2026 | HEAD -> master, github/master, github/HEAD |
+| 4ef2b70 | syncthing                                                     | 14:30:45/12-12-2026 |                                            |
 | 53de464 | yt-dlp                                                        | 13:33:01/06-12-2026 |                                            |
 | e7405ee | yt-dlp                                                        | 23:48:31/24-11-2026 |                                            |
 | e968de3 | removed old scripts                                           | 21:44:26/30-10-2026 |                                            |
@@ -285,7 +286,6 @@ status
 | a081f73 | Merge branch 'master' of github.com:NapoleonWils0n/debian-bin | 20:29:22/28-10-2026 |                                            |
 | 6c31c77 | ossuary rust                                                  | 20:28:29/28-10-2026 |                                            |
 | 5195034 | ossuary shell script removed                                  | 20:27:25/28-10-2026 |                                            |
-| 7a4b93b | yt-dlp                                                        | 23:09:17/26-10-2026 |                                            |
 #+end_quote
 
 *** debian-dotfiles
