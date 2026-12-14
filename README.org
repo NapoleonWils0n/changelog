@@ -27,7 +27,7 @@ expanded_path=$(eval echo "${path}") # Force shell expansion
 git -C "${expanded_path}" log --pretty=format:'%h, %s, %cd, "%D"' -10 --date=format:'%H:%M:%S/%d-%m-%Y' 
 #+end_src
 
-** cerberus
+** XPS cerberus
 
 github url
 
@@ -48,6 +48,18 @@ git status
 #+end_src
 
 #+RESULTS: cerberus
+#+begin_quote
+| ec926916 | nv-sglrun local build                            | 14:07:10/14-12-2026 | HEAD -> master, github/master, github/HEAD |
+| c7989a06 | nv-sglrun build latest version                   | 19:02:40/12-12-2026 |                                            |
+| 2d9af90b | yt-dlp download video and audio formats          | 19:50:59/11-12-2026 |                                            |
+| b4baf850 | voice commands                                   | 17:20:39/11-12-2026 |                                            |
+| 4e2c5697 | emacs command and dictaion modes speech commands | 20:47:23/09-12-2026 |                                            |
+| 4bb44a70 | whisper dictation mode                           | 15:31:24/08-12-2026 |                                            |
+| 17fe0479 | silero vad emacs                                 | 22:33:20/07-12-2026 |                                            |
+| 1d1122eb | silero vad                                       | 22:27:52/07-12-2026 |                                            |
+| 85224231 | at command                                       | 14:39:13/05-12-2026 |                                            |
+| 37899ad5 | at freebsd                                       | 15:14:14/02-12-2026 |                                            |
+#+end_quote
 
 ** freebsd
 *** XPS freebsd-bin-xps
@@ -72,7 +84,8 @@ status
 
 #+RESULTS: freebsd-bin-xps
 #+begin_quote
-| 925d906 | nv-sglrun local build             | 13:16:46/14-12-2026 | HEAD -> master, github/master |
+| 620d332 | nv-sglrun                         | 14:03:20/14-12-2026 | HEAD -> master, github/master |
+| 925d906 | nv-sglrun local build             | 13:16:46/14-12-2026 |                               |
 | fd5f1be | yt-dlp                            | 13:58:39/13-12-2026 |                               |
 | 092f64d | nv-sglrun                         | 19:00:20/12-12-2026 |                               |
 | f8cbeae | nv-sglrun new build               | 18:58:33/12-12-2026 |                               |
@@ -81,7 +94,6 @@ status
 | 64239cd | gitignore whisper server          | 22:37:08/02-11-2026 |                               |
 | f2288fd | record desktop audio shell script | 00:57:26/31-10-2026 |                               |
 | 6f29e69 | record-desktop-audio              | 00:49:23/31-10-2026 |                               |
-| 76a6083 | adding new version                | 23:16:20/30-10-2026 |                               |
 #+end_quote
 
 *** freebsd-dotfiles-xps
