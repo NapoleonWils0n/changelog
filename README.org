@@ -49,16 +49,16 @@ git status
 
 #+RESULTS: cerberus
 #+begin_quote
-| cdc0342e | freebsd 15.2 audio group                         | 21:29:52/15-12-2026 | HEAD -> master, github/master, github/HEAD |
-| cb04f1d4 | freebsd 15.2 upgrade                             | 21:19:30/15-12-2026 |                                            |
-| 560a7f69 | freebsd 15.2 upgrade                             | 20:15:04/15-12-2026 |                                            |
-| 830c79b5 | phony command dired mpv                          | 21:20:21/14-12-2026 |                                            |
-| 42bb4a52 | nv-sglrun                                        | 14:11:19/14-12-2026 |                                            |
-| ec926916 | nv-sglrun local build                            | 14:07:10/14-12-2026 |                                            |
-| c7989a06 | nv-sglrun build latest version                   | 19:02:40/12-12-2026 |                                            |
-| 2d9af90b | yt-dlp download video and audio formats          | 19:50:59/11-12-2026 |                                            |
-| b4baf850 | voice commands                                   | 17:20:39/11-12-2026 |                                            |
-| 4e2c5697 | emacs command and dictaion modes speech commands | 20:47:23/09-12-2026 |                                            |
+| 6bff9598 | freebsd 15.2 audio mute toggle          | 21:57:10/15-12-2026 | HEAD -> master, github/master, github/HEAD |
+| cdc0342e | freebsd 15.2 audio group                | 21:29:52/15-12-2026 |                                            |
+| cb04f1d4 | freebsd 15.2 upgrade                    | 21:19:30/15-12-2026 |                                            |
+| 560a7f69 | freebsd 15.2 upgrade                    | 20:15:04/15-12-2026 |                                            |
+| 830c79b5 | phony command dired mpv                 | 21:20:21/14-12-2026 |                                            |
+| 42bb4a52 | nv-sglrun                               | 14:11:19/14-12-2026 |                                            |
+| ec926916 | nv-sglrun local build                   | 14:07:10/14-12-2026 |                                            |
+| c7989a06 | nv-sglrun build latest version          | 19:02:40/12-12-2026 |                                            |
+| 2d9af90b | yt-dlp download video and audio formats | 19:50:59/11-12-2026 |                                            |
+| b4baf850 | voice commands                          | 17:20:39/11-12-2026 |                                            |
 #+end_quote
 
 ** freebsd
