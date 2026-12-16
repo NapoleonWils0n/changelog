@@ -96,7 +96,7 @@ status
 | 6f29e69 | record-desktop-audio              | 00:49:23/31-10-2026 |                               |
 #+end_quote
 
-*** freebsd-dotfiles-xps
+*** XPS freebsd-dotfiles-xps
 
 github url
 
@@ -118,7 +118,9 @@ status
 
 #+RESULTS: freebsd-dotfiles-xps
 #+begin_quote
-| 73ac21b   | phony commands for dired and mpv            | 20:46:39/14-12-2026 | HEAD -> master, github/master, github/HEAD |
+| 7146313   | mpd audio group                             | 22:43:08/15-12-2026 | HEAD -> master, github/master, github/HEAD |
+| 024c99f   | mute toggle                                 | 21:54:13/15-12-2026 |                                            |
+| 73ac21b   | phony commands for dired and mpv            | 20:46:39/14-12-2026 |                                            |
 | 1.851e+83 | dired listing switches                      | 18:10:08/13-12-2026 |                                            |
 | 464f220   | emacs dired sort by size                    | 15:36:28/13-12-2026 |                                            |
 | 37d9aee   | emacs dired sort by size                    | 15:33:55/13-12-2026 |                                            |
@@ -126,8 +128,6 @@ status
 | a100cbd   | emacs silero shell commands                 | 17:16:50/11-12-2026 |                                            |
 | fd4f545   | command and dictation modes speech commands | 20:37:13/09-12-2026 |                                            |
 | 3894f64   | whisper dictation mode trim white space     | 15:29:53/08-12-2026 |                                            |
-| f941a15   | mangowm fixed typo                          | 13:08:34/08-12-2026 |                                            |
-| 596d260   | mangowm wlr which key                       | 22:53:21/07-12-2026 |                                            |
 #+end_quote
 
 *** XPS freebsd-root-xps
