@@ -49,7 +49,8 @@ git status
 
 #+RESULTS: cerberus
 #+begin_quote
-| 0b9932c9 | emacs phony voice commands        | 15:19:52/19-12-2026 | HEAD -> master, github/master, github/HEAD |
+| 7ec76796 | emacs voice detect on or off      | 19:02:37/19-12-2026 | HEAD -> master, github/master, github/HEAD |
+| 0b9932c9 | emacs phony voice commands        | 15:19:52/19-12-2026 |                                            |
 | df61d93f | voice commands                    | 15:18:04/19-12-2026 |                                            |
 | 19673c04 | emac phony wtype control commands | 15:45:21/18-12-2026 |                                            |
 | f8f58cf8 | emacs phony wtype                 | 15:27:58/18-12-2026 |                                            |
@@ -58,7 +59,6 @@ git status
 | cdc0342e | freebsd 15.2 audio group          | 21:29:52/15-12-2026 |                                            |
 | cb04f1d4 | freebsd 15.2 upgrade              | 21:19:30/15-12-2026 |                                            |
 | 560a7f69 | freebsd 15.2 upgrade              | 20:15:04/15-12-2026 |                                            |
-| 830c79b5 | phony command dired mpv           | 21:20:21/14-12-2026 |                                            |
 #+end_quote
 
 ** freebsd
@@ -118,7 +118,8 @@ status
 
 #+RESULTS: freebsd-dotfiles-xps
 #+begin_quote
-| 7d61695   | emacs phony wtype control commands | 15:42:49/18-12-2026 | HEAD -> master, github/master, github/HEAD |
+| 3cc1e26   | emacs stop vad voice command       | 18:56:06/19-12-2026 | HEAD -> master, github/master, github/HEAD |
+| 7d61695   | emacs phony wtype control commands | 15:42:49/18-12-2026 |                                            |
 | c3cab4e   | emacs phony wtype                  | 15:24:30/18-12-2026 |                                            |
 | b286ffd   | emacs phony wtype                  | 15:12:36/18-12-2026 |                                            |
 | 02bc9a2   | phony lisp mute                    | 14:04:14/16-12-2026 |                                            |
@@ -127,7 +128,6 @@ status
 | 73ac21b   | phony commands for dired and mpv   | 20:46:39/14-12-2026 |                                            |
 | 1.851e+83 | dired listing switches             | 18:10:08/13-12-2026 |                                            |
 | 464f220   | emacs dired sort by size           | 15:36:28/13-12-2026 |                                            |
-| 37d9aee   | emacs dired sort by size           | 15:33:55/13-12-2026 |                                            |
 #+end_quote
 
 *** freebsd-root-xps
