@@ -27,7 +27,7 @@ expanded_path=$(eval echo "${path}") # Force shell expansion
 git -C "${expanded_path}" log --pretty=format:'%h, %s, %cd, "%D"' -10 --date=format:'%H:%M:%S/%d-%m-%Y' 
 #+end_src
 
-** cerberus
+** XPS cerberus
 
 github url
 
@@ -49,7 +49,9 @@ git status
 
 #+RESULTS: cerberus
 #+begin_quote
-| 19673c04 | emac phony wtype control commands | 15:45:21/18-12-2026 | HEAD -> master, github/master, github/HEAD |
+| 0b9932c9 | emacs phony voice commands        | 15:19:52/19-12-2026 | HEAD -> master, github/master, github/HEAD |
+| df61d93f | voice commands                    | 15:18:04/19-12-2026 |                                            |
+| 19673c04 | emac phony wtype control commands | 15:45:21/18-12-2026 |                                            |
 | f8f58cf8 | emacs phony wtype                 | 15:27:58/18-12-2026 |                                            |
 | 4b831d44 | phony volume mute                 | 14:05:04/16-12-2026 |                                            |
 | 6bff9598 | freebsd 15.2 audio mute toggle    | 21:57:10/15-12-2026 |                                            |
@@ -57,8 +59,6 @@ git status
 | cb04f1d4 | freebsd 15.2 upgrade              | 21:19:30/15-12-2026 |                                            |
 | 560a7f69 | freebsd 15.2 upgrade              | 20:15:04/15-12-2026 |                                            |
 | 830c79b5 | phony command dired mpv           | 21:20:21/14-12-2026 |                                            |
-| 42bb4a52 | nv-sglrun                         | 14:11:19/14-12-2026 |                                            |
-| ec926916 | nv-sglrun local build             | 14:07:10/14-12-2026 |                                            |
 #+end_quote
 
 ** freebsd
@@ -96,7 +96,7 @@ status
 | 6f29e69 | record-desktop-audio              | 00:49:23/31-10-2026 |                               |
 #+end_quote
 
-*** freebsd-dotfiles-xps
+*** XPS freebsd-dotfiles-xps
 
 github url
 
