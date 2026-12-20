@@ -27,7 +27,7 @@ expanded_path=$(eval echo "${path}") # Force shell expansion
 git -C "${expanded_path}" log --pretty=format:'%h, %s, %cd, "%D"' -10 --date=format:'%H:%M:%S/%d-%m-%Y' 
 #+end_src
 
-** XPS cerberus
+** cerberus
 
 github url
 
@@ -49,7 +49,9 @@ git status
 
 #+RESULTS: cerberus
 #+begin_quote
-| 12313438 | org agenda wait for pid           | 15:39:50/20-12-2026 | HEAD -> master, github/master, github/HEAD |
+| ab355090 | wait for pid                      | 19:22:19/20-12-2026 | HEAD -> master, github/master, github/HEAD |
+| 2809c59a | wait for pid                      | 19:04:16/20-12-2026 |                                            |
+| 12313438 | org agenda wait for pid           | 15:39:50/20-12-2026 |                                            |
 | cc65872d | emacs phony control fix           | 14:15:41/20-12-2026 |                                            |
 | 7ec76796 | emacs voice detect on or off      | 19:02:37/19-12-2026 |                                            |
 | 0b9932c9 | emacs phony voice commands        | 15:19:52/19-12-2026 |                                            |
@@ -57,8 +59,6 @@ git status
 | 19673c04 | emac phony wtype control commands | 15:45:21/18-12-2026 |                                            |
 | f8f58cf8 | emacs phony wtype                 | 15:27:58/18-12-2026 |                                            |
 | 4b831d44 | phony volume mute                 | 14:05:04/16-12-2026 |                                            |
-| 6bff9598 | freebsd 15.2 audio mute toggle    | 21:57:10/15-12-2026 |                                            |
-| cdc0342e | freebsd 15.2 audio group          | 21:29:52/15-12-2026 |                                            |
 #+end_quote
 
 ** freebsd
@@ -96,7 +96,7 @@ status
 | 6f29e69 | record-desktop-audio              | 00:49:23/31-10-2026 |                               |
 #+end_quote
 
-*** XPS freebsd-dotfiles-xps
+*** freebsd-dotfiles-xps
 
 github url
 
@@ -118,7 +118,8 @@ status
 
 #+RESULTS: freebsd-dotfiles-xps
 #+begin_quote
-| e05d498 | wait for pid                       | 15:37:15/20-12-2026 | HEAD -> master, github/master, github/HEAD |
+| 8099896 | bookmarks                          | 18:48:37/20-12-2026 | HEAD -> master, github/master, github/HEAD |
+| e05d498 | wait for pid                       | 15:37:15/20-12-2026 |                                            |
 | 847751d | emacs phony control fix            | 14:00:59/20-12-2026 |                                            |
 | ed22d53 | org agenda wait for pid            | 21:04:47/19-12-2026 |                                            |
 | 050e0d5 | org agenda                         | 19:37:58/19-12-2026 |                                            |
@@ -127,7 +128,6 @@ status
 | c3cab4e | emacs phony wtype                  | 15:24:30/18-12-2026 |                                            |
 | b286ffd | emacs phony wtype                  | 15:12:36/18-12-2026 |                                            |
 | 02bc9a2 | phony lisp mute                    | 14:04:14/16-12-2026 |                                            |
-| 7146313 | mpd audio group                    | 22:43:08/15-12-2026 |                                            |
 #+end_quote
 
 *** freebsd-root-xps
@@ -187,7 +187,8 @@ status
 
 #+RESULTS: openbsd-bin-macbook
 #+begin_quote
-| 433b444 | ossuary rust        | 20:40:22/28-10-2026 | HEAD -> master, github/master, github/HEAD |
+| 56ea10b | pwait               | 18:31:47/20-12-2026 | HEAD -> master, github/master, github/HEAD |
+| 433b444 | ossuary rust        | 20:40:22/28-10-2026 |                                            |
 | 4e12c61 | ossuary             | 14:50:27/22-09-2026 |                                            |
 | 10df59a | openbsd ossuary     | 20:26:54/20-09-2026 |                                            |
 | b870e98 | openbsd ossuary     | 20:21:43/20-09-2026 |                                            |
@@ -219,16 +220,16 @@ status
 
 #+RESULTS: openbsd-dotfiles-macbook
 #+begin_quote
-| 8a95d43 | openbsd package list     | 18:22:30/13-12-2026 | HEAD -> master, github/master |
+| e434f20 | bookmarks                | 18:47:32/20-12-2026 | HEAD -> master, github/master |
+| 860a079 | bookmarks                | 18:41:41/20-12-2026 |                               |
+| 4ef532d | wait for pid             | 18:31:14/20-12-2026 |                               |
+| 8a95d43 | openbsd package list     | 18:22:30/13-12-2026 |                               |
 | d8cfaad | dired listing switches   | 18:18:29/13-12-2026 |                               |
 | 518f422 | emacs dired sort by size | 15:37:30/13-12-2026 |                               |
 | faed922 | emamux                   | 14:14:57/12-12-2026 |                               |
 | e0ad8a9 | remove gptel             | 23:01:07/19-10-2026 |                               |
 | 9512bb6 | emacs gptel              | 00:09:12/19-10-2026 |                               |
 | 047ad8d | wf-recorder              | 15:03:33/26-09-2026 |                               |
-| 221597  | mpv config               | 18:43:58/22-09-2026 |                               |
-| 8d426e1 | xdg Downloads            | 15:37:48/22-09-2026 |                               |
-| cd8ef1d | openbsd dotfiles         | 13:19:21/18-09-2026 |                               |
 #+end_quote
 
 *** openbsd-root-macbook
@@ -322,7 +323,9 @@ status
 
 #+RESULTS: debian-dotfiles
 #+begin_quote
-| 283ee7c      | dired listing switches     | 18:19:54/13-12-2026 | HEAD -> master, github/master, github/HEAD |
+| 1.0e+INF     | wait for pid               | 19:22:43/20-12-2026 | HEAD -> master, github/master, github/HEAD |
+| 0ad5aa1      | bookmarks                  | 19:10:33/20-12-2026 |                                            |
+| 283ee7c      | dired listing switches     | 18:19:54/13-12-2026 |                                            |
 | 9224900000.0 | emacs dired sort by size   | 15:38:30/13-12-2026 |                                            |
 | 5b99c2a      | emamux                     | 14:13:33/12-12-2026 |                                            |
 | b070bfc      | rust mode                  | 22:07:24/30-10-2026 |                                            |
@@ -330,8 +333,6 @@ status
 | 830989d      | emacs gptel gemini mcp     | 13:49:15/20-10-2026 |                                            |
 | 9a70449      | remove gptel               | 23:00:32/19-10-2026 |                                            |
 | 9c1bb5d      | emacs gptel                | 00:07:59/19-10-2026 |                                            |
-| 4e376c3      | removed gptel              | 18:22:22/08-10-2026 |                                            |
-| f20a152      | emacs tramp ssh            | 22:35:12/10-09-2026 |                                            |
 #+end_quote
 
 *** debian-root
