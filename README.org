@@ -27,7 +27,7 @@ expanded_path=$(eval echo "${path}") # Force shell expansion
 git -C "${expanded_path}" log --pretty=format:'%h, %s, %cd, "%D"' -10 --date=format:'%H:%M:%S/%d-%m-%Y' 
 #+end_src
 
-** cerberus
+** XPS cerberus
 
 github url
 
@@ -49,7 +49,8 @@ git status
 
 #+RESULTS: cerberus
 #+begin_quote
-| ab355090 | wait for pid                      | 19:22:19/20-12-2026 | HEAD -> master, github/master, github/HEAD |
+| 4ce07338 | emacs wait-for-pid                | 23:12:25/20-12-2026 | HEAD -> master, github/master, github/HEAD |
+| ab355090 | wait for pid                      | 19:22:19/20-12-2026 |                                            |
 | 2809c59a | wait for pid                      | 19:04:16/20-12-2026 |                                            |
 | 12313438 | org agenda wait for pid           | 15:39:50/20-12-2026 |                                            |
 | cc65872d | emacs phony control fix           | 14:15:41/20-12-2026 |                                            |
@@ -58,7 +59,6 @@ git status
 | df61d93f | voice commands                    | 15:18:04/19-12-2026 |                                            |
 | 19673c04 | emac phony wtype control commands | 15:45:21/18-12-2026 |                                            |
 | f8f58cf8 | emacs phony wtype                 | 15:27:58/18-12-2026 |                                            |
-| 4b831d44 | phony volume mute                 | 14:05:04/16-12-2026 |                                            |
 #+end_quote
 
 ** freebsd
