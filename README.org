@@ -49,16 +49,16 @@ git status
 
 #+RESULTS: cerberus
 #+begin_quote
-| b4a5931f | emacs wait-for-pid                | 23:33:57/20-12-2026 | HEAD -> master, github/master, github/HEAD |
-| 4ce07338 | emacs wait-for-pid                | 23:12:25/20-12-2026 |                                            |
-| ab355090 | wait for pid                      | 19:22:19/20-12-2026 |                                            |
-| 2809c59a | wait for pid                      | 19:04:16/20-12-2026 |                                            |
-| 12313438 | org agenda wait for pid           | 15:39:50/20-12-2026 |                                            |
-| cc65872d | emacs phony control fix           | 14:15:41/20-12-2026 |                                            |
-| 7ec76796 | emacs voice detect on or off      | 19:02:37/19-12-2026 |                                            |
-| 0b9932c9 | emacs phony voice commands        | 15:19:52/19-12-2026 |                                            |
-| df61d93f | voice commands                    | 15:18:04/19-12-2026 |                                            |
-| 19673c04 | emac phony wtype control commands | 15:45:21/18-12-2026 |                                            |
+| 3b9baade | emacs wait for pid without consult | 15:39:20/21-12-2026 | HEAD -> master, github/master, github/HEAD |
+| b4a5931f | emacs wait-for-pid                 | 23:33:57/20-12-2026 |                                            |
+| 4ce07338 | emacs wait-for-pid                 | 23:12:25/20-12-2026 |                                            |
+| ab355090 | wait for pid                       | 19:22:19/20-12-2026 |                                            |
+| 2809c59a | wait for pid                       | 19:04:16/20-12-2026 |                                            |
+| 12313438 | org agenda wait for pid            | 15:39:50/20-12-2026 |                                            |
+| cc65872d | emacs phony control fix            | 14:15:41/20-12-2026 |                                            |
+| 7ec76796 | emacs voice detect on or off       | 19:02:37/19-12-2026 |                                            |
+| 0b9932c9 | emacs phony voice commands         | 15:19:52/19-12-2026 |                                            |
+| df61d93f | voice commands                     | 15:18:04/19-12-2026 |                                            |
 #+end_quote
 
 ** freebsd
@@ -96,7 +96,7 @@ status
 | 6f29e69 | record-desktop-audio              | 00:49:23/31-10-2026 |                               |
 #+end_quote
 
-*** freebsd-dotfiles-xps
+*** XPS freebsd-dotfiles-xps
 
 github url
 
@@ -118,7 +118,8 @@ status
 
 #+RESULTS: freebsd-dotfiles-xps
 #+begin_quote
-| 8099896 | bookmarks                          | 18:48:37/20-12-2026 | HEAD -> master, github/master, github/HEAD |
+| 1c8abe9 | wait for pid without consult       | 15:28:22/21-12-2026 | HEAD -> master, github/master, github/HEAD |
+| 8099896 | bookmarks                          | 18:48:37/20-12-2026 |                                            |
 | e05d498 | wait for pid                       | 15:37:15/20-12-2026 |                                            |
 | 847751d | emacs phony control fix            | 14:00:59/20-12-2026 |                                            |
 | ed22d53 | org agenda wait for pid            | 21:04:47/19-12-2026 |                                            |
@@ -127,7 +128,6 @@ status
 | 7d61695 | emacs phony wtype control commands | 15:42:49/18-12-2026 |                                            |
 | c3cab4e | emacs phony wtype                  | 15:24:30/18-12-2026 |                                            |
 | b286ffd | emacs phony wtype                  | 15:12:36/18-12-2026 |                                            |
-| 02bc9a2 | phony lisp mute                    | 14:04:14/16-12-2026 |                                            |
 #+end_quote
 
 *** freebsd-root-xps
@@ -198,7 +198,7 @@ status
 | 6461e2f | openbsd bin macbook | 22:21:12/16-09-2026 |                                            |
 #+end_quote
 
-*** openbsd-dotfiles-macbook
+*** XPS openbsd-dotfiles-macbook
 
 github url
 
@@ -220,16 +220,16 @@ status
 
 #+RESULTS: openbsd-dotfiles-macbook
 #+begin_quote
-| e434f20 | bookmarks                | 18:47:32/20-12-2026 | HEAD -> master, github/master |
-| 860a079 | bookmarks                | 18:41:41/20-12-2026 |                               |
-| 4ef532d | wait for pid             | 18:31:14/20-12-2026 |                               |
-| 8a95d43 | openbsd package list     | 18:22:30/13-12-2026 |                               |
-| d8cfaad | dired listing switches   | 18:18:29/13-12-2026 |                               |
-| 518f422 | emacs dired sort by size | 15:37:30/13-12-2026 |                               |
-| faed922 | emamux                   | 14:14:57/12-12-2026 |                               |
-| e0ad8a9 | remove gptel             | 23:01:07/19-10-2026 |                               |
-| 9512bb6 | emacs gptel              | 00:09:12/19-10-2026 |                               |
-| 047ad8d | wf-recorder              | 15:03:33/26-09-2026 |                               |
+| c7e96c2 | emacs wiat for pid without consult | 15:30:11/21-12-2026 | HEAD -> master, github/master |
+| e434f20 | bookmarks                          | 18:47:32/20-12-2026 |                               |
+| 860a079 | bookmarks                          | 18:41:41/20-12-2026 |                               |
+| 4ef532d | wait for pid                       | 18:31:14/20-12-2026 |                               |
+| 8a95d43 | openbsd package list               | 18:22:30/13-12-2026 |                               |
+| d8cfaad | dired listing switches             | 18:18:29/13-12-2026 |                               |
+| 518f422 | emacs dired sort by size           | 15:37:30/13-12-2026 |                               |
+| faed922 | emamux                             | 14:14:57/12-12-2026 |                               |
+| e0ad8a9 | remove gptel                       | 23:01:07/19-10-2026 |                               |
+| 9512bb6 | emacs gptel                        | 00:09:12/19-10-2026 |                               |
 #+end_quote
 
 *** openbsd-root-macbook
@@ -301,7 +301,7 @@ status
 | 5195034 | ossuary shell script removed                                  | 20:27:25/28-10-2026 |                                            |
 #+end_quote
 
-*** debian-dotfiles
+*** XPS debian-dotfiles
 
 github url
 
@@ -323,16 +323,16 @@ status
 
 #+RESULTS: debian-dotfiles
 #+begin_quote
-| 1.0e+INF     | wait for pid               | 19:22:43/20-12-2026 | HEAD -> master, github/master, github/HEAD |
-| 0ad5aa1      | bookmarks                  | 19:10:33/20-12-2026 |                                            |
-| 283ee7c      | dired listing switches     | 18:19:54/13-12-2026 |                                            |
-| 9224900000.0 | emacs dired sort by size   | 15:38:30/13-12-2026 |                                            |
-| 5b99c2a      | emamux                     | 14:13:33/12-12-2026 |                                            |
-| b070bfc      | rust mode                  | 22:07:24/30-10-2026 |                                            |
-| 0d693fc      | removed gptel tool and mcp | 20:58:15/20-10-2026 |                                            |
-| 830989d      | emacs gptel gemini mcp     | 13:49:15/20-10-2026 |                                            |
-| 9a70449      | remove gptel               | 23:00:32/19-10-2026 |                                            |
-| 9c1bb5d      | emacs gptel                | 00:07:59/19-10-2026 |                                            |
+| e5c6af7      | emacs wait for pid without consult | 15:38:42/21-12-2026 | HEAD -> master, github/master, github/HEAD |
+| 1.0e+INF     | wait for pid                       | 19:22:43/20-12-2026 |                                            |
+| 0ad5aa1      | bookmarks                          | 19:10:33/20-12-2026 |                                            |
+| 283ee7c      | dired listing switches             | 18:19:54/13-12-2026 |                                            |
+| 9224900000.0 | emacs dired sort by size           | 15:38:30/13-12-2026 |                                            |
+| 5b99c2a      | emamux                             | 14:13:33/12-12-2026 |                                            |
+| b070bfc      | rust mode                          | 22:07:24/30-10-2026 |                                            |
+| 0d693fc      | removed gptel tool and mcp         | 20:58:15/20-10-2026 |                                            |
+| 830989d      | emacs gptel gemini mcp             | 13:49:15/20-10-2026 |                                            |
+| 9a70449      | remove gptel                       | 23:00:32/19-10-2026 |                                            |
 #+end_quote
 
 *** debian-root
