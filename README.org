@@ -27,7 +27,7 @@ expanded_path=$(eval echo "${path}") # Force shell expansion
 git -C "${expanded_path}" log --pretty=format:'%h, %s, %cd, "%D"' -10 --date=format:'%H:%M:%S/%d-%m-%Y' 
 #+end_src
 
-** XPS cerberus
+** cerberus
 
 github url
 
@@ -96,7 +96,7 @@ status
 | 6f29e69 | record-desktop-audio              | 00:49:23/31-10-2026 |                               |
 #+end_quote
 
-*** XPS freebsd-dotfiles-xps
+*** freebsd-dotfiles-xps
 
 github url
 
@@ -198,7 +198,7 @@ status
 | 6461e2f | openbsd bin macbook | 22:21:12/16-09-2026 |                                            |
 #+end_quote
 
-*** XPS openbsd-dotfiles-macbook
+*** openbsd-dotfiles-macbook
 
 github url
 
@@ -301,7 +301,7 @@ status
 | 5195034 | ossuary shell script removed                                  | 20:27:25/28-10-2026 |                                            |
 #+end_quote
 
-*** XPS debian-dotfiles
+*** debian-dotfiles
 
 github url
 
