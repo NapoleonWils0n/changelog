@@ -27,7 +27,7 @@ expanded_path=$(eval echo "${path}") # Force shell expansion
 git -C "${expanded_path}" log --pretty=format:'%h, %s, %cd, "%D"' -10 --date=format:'%H:%M:%S/%d-%m-%Y' 
 #+end_src
 
-** cerberus
+** XPS cerberus
 
 github url
 
@@ -49,7 +49,8 @@ git status
 
 #+RESULTS: cerberus
 #+begin_quote
-| 3b9baade | emacs wait for pid without consult | 15:39:20/21-12-2026 | HEAD -> master, github/master, github/HEAD |
+| dc3555db | freebsd podman                     | 14:55:38/23-12-2026 | HEAD -> master, github/master, github/HEAD |
+| 3b9baade | emacs wait for pid without consult | 15:39:20/21-12-2026 |                                            |
 | b4a5931f | emacs wait-for-pid                 | 23:33:57/20-12-2026 |                                            |
 | 4ce07338 | emacs wait-for-pid                 | 23:12:25/20-12-2026 |                                            |
 | ab355090 | wait for pid                       | 19:22:19/20-12-2026 |                                            |
@@ -58,7 +59,6 @@ git status
 | cc65872d | emacs phony control fix            | 14:15:41/20-12-2026 |                                            |
 | 7ec76796 | emacs voice detect on or off       | 19:02:37/19-12-2026 |                                            |
 | 0b9932c9 | emacs phony voice commands         | 15:19:52/19-12-2026 |                                            |
-| df61d93f | voice commands                     | 15:18:04/19-12-2026 |                                            |
 #+end_quote
 
 ** freebsd
@@ -96,7 +96,7 @@ status
 | 6f29e69 | record-desktop-audio              | 00:49:23/31-10-2026 |                               |
 #+end_quote
 
-*** freebsd-dotfiles-xps
+*** XPS freebsd-dotfiles-xps
 
 github url
 
@@ -118,7 +118,8 @@ status
 
 #+RESULTS: freebsd-dotfiles-xps
 #+begin_quote
-| f8d4720 | emacs task-spooler                 | 21:51:03/22-12-2026 | HEAD -> master, github/master, github/HEAD |
+| e9a0a08 | freebsd podman-compose             | 14:56:02/23-12-2026 | HEAD -> master, github/master, github/HEAD |
+| f8d4720 | emacs task-spooler                 | 21:51:03/22-12-2026 |                                            |
 | 1c8abe9 | wait for pid without consult       | 15:28:22/21-12-2026 |                                            |
 | 8099896 | bookmarks                          | 18:48:37/20-12-2026 |                                            |
 | e05d498 | wait for pid                       | 15:37:15/20-12-2026 |                                            |
@@ -127,7 +128,6 @@ status
 | 050e0d5 | org agenda                         | 19:37:58/19-12-2026 |                                            |
 | 3cc1e26 | emacs stop vad voice command       | 18:56:06/19-12-2026 |                                            |
 | 7d61695 | emacs phony wtype control commands | 15:42:49/18-12-2026 |                                            |
-| c3cab4e | emacs phony wtype                  | 15:24:30/18-12-2026 |                                            |
 #+end_quote
 
 *** freebsd-root-xps
