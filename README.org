@@ -96,7 +96,7 @@ status
 | 6f29e69 | record-desktop-audio              | 00:49:23/31-10-2026 |                               |
 #+end_quote
 
-*** XPS freebsd-dotfiles-xps
+*** freebsd-dotfiles-xps
 
 github url
 
@@ -301,7 +301,7 @@ status
 | 5195034 | ossuary shell script removed                                  | 20:27:25/28-10-2026 |                                            |
 #+end_quote
 
-*** XPS debian-dotfiles
+*** debian-dotfiles
 
 github url
 
@@ -368,12 +368,6 @@ status
 | 8d99268 | debian root dotfiles | 13:49:16/21-02-2017 |                               |
 #+end_quote
 
-** XPS todo
+** todo
 
 pull from github
-
-#+begin_example
-~/git/projects/task-spooler/
-#+end_example
-
-https://github.com/NapoleonWils0n/task-spooler
