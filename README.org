@@ -373,3 +373,5 @@ status
 pull from github
 
 https://github.com/NapoleonWils0n/freebsd-cuda
+
+https://github.com/NapoleonWils0n/freebsd-nixpkgs
