@@ -27,7 +27,7 @@ expanded_path=$(eval echo "${path}") # Force shell expansion
 git -C "${expanded_path}" log --pretty=format:'%h, %s, %cd, "%D"' -10 --date=format:'%H:%M:%S/%d-%m-%Y' 
 #+end_src
 
-** TODO cerberus
+** XPS cerberus
 
 github url
 
@@ -368,6 +368,8 @@ status
 | 8d99268 | debian root dotfiles | 13:49:16/21-02-2017 |                               |
 #+end_quote
 
-** todo
+** XPS todo
 
 pull from github
+
+https://github.com/NapoleonWils0n/task-spooler
