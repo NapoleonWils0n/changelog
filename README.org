@@ -118,7 +118,9 @@ status
 
 #+RESULTS: freebsd-dotfiles-xps
 #+begin_quote
-| dc0a849 | scratchpad                                  | 21:27:58/30-12-2026 | HEAD -> master, github/master, github/HEAD |
+| 80bac76 | emacs scratchpad                            | 15:59:32/31-12-2026 | HEAD -> master, github/master, github/HEAD |
+| fd415fd | mango                                       | 14:16:30/31-12-2026 |                                            |
+| dc0a849 | scratchpad                                  | 21:27:58/30-12-2026 |                                            |
 | 1cb13a7 | mango scratchpad                            | 21:19:29/30-12-2026 |                                            |
 | e0bb2d6 | emacs bind c-z for execute-extended-command | 20:05:19/30-12-2026 |                                            |
 | d71fb1e | pcmanfm-gtk3                                | 15:20:57/26-12-2026 |                                            |
@@ -126,8 +128,6 @@ status
 | f8d4720 | emacs task-spooler                          | 21:51:03/22-12-2026 |                                            |
 | 1c8abe9 | wait for pid without consult                | 15:28:22/21-12-2026 |                                            |
 | 8099896 | bookmarks                                   | 18:48:37/20-12-2026 |                                            |
-| e05d498 | wait for pid                                | 15:37:15/20-12-2026 |                                            |
-| 847751d | emacs phony control fix                     | 14:00:59/20-12-2026 |                                            |
 #+end_quote
 
 *** freebsd-root-xps
