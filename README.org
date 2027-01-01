@@ -49,7 +49,8 @@ git status
 
 #+RESULTS: cerberus
 #+begin_quote
-| 49d3ad05 | emacs task spooler tasks           | 17:32:07/27-12-2026 | HEAD -> master, github/master, github/HEAD |
+| 1f32d8bd | emacs scratchpad                   | 22:19:31/01-01-2027 | HEAD -> master, github/master, github/HEAD |
+| 49d3ad05 | emacs task spooler tasks           | 17:32:07/27-12-2026 |                                            |
 | dc3555db | freebsd podman                     | 14:55:38/23-12-2026 |                                            |
 | 3b9baade | emacs wait for pid without consult | 15:39:20/21-12-2026 |                                            |
 | b4a5931f | emacs wait-for-pid                 | 23:33:57/20-12-2026 |                                            |
@@ -58,7 +59,6 @@ git status
 | 2809c59a | wait for pid                       | 19:04:16/20-12-2026 |                                            |
 | 12313438 | org agenda wait for pid            | 15:39:50/20-12-2026 |                                            |
 | cc65872d | emacs phony control fix            | 14:15:41/20-12-2026 |                                            |
-| 7ec76796 | emacs voice detect on or off       | 19:02:37/19-12-2026 |                                            |
 #+end_quote
 
 ** freebsd
@@ -118,7 +118,8 @@ status
 
 #+RESULTS: freebsd-dotfiles-xps
 #+begin_quote
-| 80bac76 | emacs scratchpad                            | 15:59:32/31-12-2026 | HEAD -> master, github/master, github/HEAD |
+| dd6c728 | emacs simple scratchpad                     | 22:23:08/01-01-2027 | HEAD -> master, github/master, github/HEAD |
+| 80bac76 | emacs scratchpad                            | 15:59:32/31-12-2026 |                                            |
 | fd415fd | mango                                       | 14:16:30/31-12-2026 |                                            |
 | dc0a849 | scratchpad                                  | 21:27:58/30-12-2026 |                                            |
 | 1cb13a7 | mango scratchpad                            | 21:19:29/30-12-2026 |                                            |
@@ -127,7 +128,6 @@ status
 | e9a0a08 | freebsd podman-compose                      | 14:56:02/23-12-2026 |                                            |
 | f8d4720 | emacs task-spooler                          | 21:51:03/22-12-2026 |                                            |
 | 1c8abe9 | wait for pid without consult                | 15:28:22/21-12-2026 |                                            |
-| 8099896 | bookmarks                                   | 18:48:37/20-12-2026 |                                            |
 #+end_quote
 
 *** freebsd-root-xps
